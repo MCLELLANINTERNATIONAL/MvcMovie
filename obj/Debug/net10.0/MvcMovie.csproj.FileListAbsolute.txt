@@ -118,7 +118,6 @@
 /Users/kimbrown/Desktop/MvcMovie/obj/Debug/net10.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
 /Users/kimbrown/Desktop/MvcMovie/obj/Debug/net10.0/scopedcss/bundle/MvcMovie.styles.css
 /Users/kimbrown/Desktop/MvcMovie/obj/Debug/net10.0/scopedcss/projectbundle/MvcMovie.bundle.scp.css
-/Users/kimbrown/Desktop/MvcMovie/obj/Debug/net10.0/compressed/8151r5ozgn-{0}-lugek5hnai-lugek5hnai.gz
 /Users/kimbrown/Desktop/MvcMovie/obj/Debug/net10.0/compressed/dqa1xiugtd-{0}-61n19gt1b8-61n19gt1b8.gz
 /Users/kimbrown/Desktop/MvcMovie/obj/Debug/net10.0/compressed/6clnpnw2tb-{0}-fr7q2aak1r-fr7q2aak1r.gz
 /Users/kimbrown/Desktop/MvcMovie/obj/Debug/net10.0/compressed/gln79jq0fq-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -461,3 +460,5 @@
 /Users/kimbrown/Desktop/MvcMovie/bin/Debug/net10.0/runtimes/win-x86/native/e_sqlite3.dll
 /Users/kimbrown/Desktop/MvcMovie/obj/Debug/net10.0/MvcMovie.csproj.AssemblyReference.cache
 /Users/kimbrown/Desktop/MvcMovie/obj/Debug/net10.0/MvcMovie.csproj.Up2Date
+/Users/kimbrown/Desktop/MvcMovie/obj/Debug/net10.0/MvcMovie.sourcelink.json
+/Users/kimbrown/Desktop/MvcMovie/obj/Debug/net10.0/compressed/8151r5ozgn-{0}-11u95lyhmo-11u95lyhmo.gz

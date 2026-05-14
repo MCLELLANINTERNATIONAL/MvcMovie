@@ -20,7 +20,7 @@ namespace MvcMovie.Controllers
         }
 
         // GET: Movies
-        public async Task<IActionResult> Index(string movieGenre, string searchString)
+        public async Task<IActionResult> Index(string movieGenre, string searchString, int? releaseYear)
         {
             if (_context.Movie == null)
             {
@@ -41,6 +41,11 @@ namespace MvcMovie.Controllers
         if (!string.IsNullOrEmpty(movieGenre))
         {
             movies = movies.Where(x => x.Genre == movieGenre);
+        }
+
+        if (releaseYear.HasValue)
+        {
+            movies = movies.Where(x => x.ReleaseDate.Year >= releaseYear.Value);
         }
 
         var movieGenreVM = new MovieGenreViewModel

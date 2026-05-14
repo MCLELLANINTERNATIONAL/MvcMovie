@@ -1,10 +1,10 @@
 @model MvcMovie.Models.MovieGenreViewModel
 
 @{
-    ViewData["Title"] = "Index";
+    ViewData["Title"] = "Favorite Movies";
 }
 
-<h1>Index</h1>
+<h1>My Favorite Movies</h1>
 
 <p>
     <a asp-action="Create">Create New</a>
@@ -17,11 +17,12 @@
         </select>
 
         <label>Title: <input type="text" asp-for="SearchString" /></label>
-        <input type="submit" value="Filter" />
+        <label>Year: <input type="number" name="releaseYear" /></label>
+        <input type="submit" value="Filter" class="filter-btn" />
     </p>
 </form>
-
-<table class="table">
+<div class="table-container">
+<table class="movie-table">
     <thead>
         <tr>
             <th>@Html.DisplayNameFor(model => model.Movies![0].Title)</th>
@@ -50,3 +51,4 @@
 }
     </tbody>
 </table>
+</div>
