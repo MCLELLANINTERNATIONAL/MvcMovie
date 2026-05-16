@@ -51,6 +51,54 @@ public static class SeedData
                     Genre = "Western",
                     Rating = "G",
                     Price = 3.99M
+                },
+                new Movie
+                {
+                    Title = "Devil Wears Prada",
+                    ReleaseDate = DateTime.Parse("2006-10-05"),
+                    Genre = "Romantic Comedy",
+                    Rating = "PG-13",
+                    Price = 4.99M
+                },
+                new Movie
+                {
+                    Title = "Top Gun: Maverick",
+                    ReleaseDate = DateTime.Parse("2022-5-27"),
+                    Genre = "Action",
+                    Rating = "PG-13",
+                    Price = 19.99M
+                },
+                new Movie
+                {
+                    Title = "Interstellar",
+                    ReleaseDate = DateTime.Parse("2014-11-07"),
+                    Genre = "Science Fiction",
+                    Rating = "PG-13",
+                    Price = 14.99M
+                },
+                new Movie
+                {
+                    Title = "The Dark Knight",
+                    ReleaseDate = DateTime.Parse("2008-7-18"),
+                    Genre = "Action",
+                    Rating = "G",
+                    Price = 12.99M
+                },
+                new Movie
+                {
+                    Title = "Hidden Figures",
+                    ReleaseDate = DateTime.Parse("2016-12-25"),
+                    Genre = "Drama",
+                    Rating = "PG",
+                    Price = 11.99M
+                },
+                new Movie
+                {
+                    Title = "Lucy",
+                    ReleaseDate = DateTime.Parse("2014-7-25"),
+                    Genre = "Science Fiction",
+                    Rating = "R",
+                    Price = 10.99M
                 }
             );
             context.SaveChanges();

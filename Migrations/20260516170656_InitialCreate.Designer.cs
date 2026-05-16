@@ -11,7 +11,7 @@ using MvcMovie.Data;
 namespace MvcMovie.Migrations
 {
     [DbContext(typeof(MvcMovieContext))]
-    [Migration("20260514161835_InitialCreate")]
+    [Migration("20260516170656_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
